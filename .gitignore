@@ -1,0 +1,17 @@
+# API key and secrets
+*.key
+*.pem
+
+# Backups of profiles, registry and code
+backup/
+*.bak
+
+# Generated profile dumps and reports (private data)
+portmaster_rules.md
+deleted_profile*.json
+deleted_profiles*.json
+fixed_versioned*.json
+stripped_public_ips*.json
+
+# Node
+node_modules/
